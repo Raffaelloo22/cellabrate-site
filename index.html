@@ -1,32 +1,128 @@
 <!doctype html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cellabrate – Support</title>
+<title>Cellabrate – Dein Weinkeller auf iPhone und iPad</title>
+<meta name="description" content="Behalte Deinen Weinkeller im Blick: Etikett fotografieren, Trinkreife sehen, Lieblinge merken. Gratis für bis zu 9 Weine.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Cellabrate – Dein Keller. Deine Momente.">
+<meta property="og:description" content="Behalte Deinen Weinkeller im Blick: Etikett fotografieren, Trinkreife sehen, Lieblinge merken.">
+<meta property="og:url" content="https://cellabrate.party/">
+<meta property="og:type" content="website">
 <link rel="icon" href="logo.svg">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<img class="logo" src="logo.svg" alt="Cellabrate">
-<h1>Cellabrate</h1>
-<p class="sub">Dein Keller. Deine Momente.</p>
+<body class="home">
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="./"><img src="logo.svg" alt="" width="22" height="22">Cellabrate</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#funktionen">Funktionen</a>
+      <a href="#preis">Preis</a>
+      <a href="#support">Support</a>
+    </nav>
+  </div>
+</header>
 
-<h2>Support</h2>
-<p>Fragen, Probleme oder Wünsche zur App? Schreib an <a href="mailto:support@cellabrate.party">support@cellabrate.party</a>.</p>
+<main id="inhalt">
+<section class="hero">
+  <img class="appicon" src="logo.svg" alt="App-Symbol von Cellabrate: ein Weinglas auf weinrotem Grund" width="112" height="112">
+  <p class="eyebrow">Cellabrate</p>
+  <h1>Dein Keller.<br>Deine Momente.</h1>
+  <p class="lead">Etikett fotografieren. Trinkreife sehen. Lieblinge merken.<br>Gratis für bis zu 9 Weine.</p>
+  <!-- Nach der Freigabe: durch den offiziellen «Laden im App Store»-Badge mit Link ersetzen. -->
+  <p class="cta"><span class="pill" aria-disabled="true">Bald im App Store</span></p>
+  <p class="small">Für iPhone und iPad.</p>
+  <img class="phone hero-phone" src="img/iphone-01-weine.webp" width="600" height="1304" alt="Weinliste in Cellabrate mit Empfehlung des Tages, Trinkreife, Wertung und Preis je Wein" fetchpriority="high">
+</section>
 
-<h2>Häufige Fragen</h2>
-<p><strong>Was kostet Cellabrate?</strong><br>
-Bis zu 9 Weine sind gratis. Für beliebig viele Weine gibt es ein Jahresabo. Es verlängert sich automatisch, wenn Du es nicht mindestens 24 Stunden vor Ablauf in den Einstellungen Deines Apple-Accounts kündigst.</p>
-<p><strong>Wie stelle ich einen Kauf wieder her?</strong><br>
-In der App unter Einstellungen → Abo → «Jahresabo ansehen» → «Käufe wiederherstellen».</p>
-<p><strong>Wie funktioniert die Etikett-Erkennung?</strong><br>
-Sie ist freiwillig und nutzt wahlweise Claude (Anthropic) oder ChatGPT (OpenAI) mit Deinem eigenen Schlüssel (Einstellungen → KI). Die Kosten rechnet der Anbieter direkt mit Dir ab. Ohne Schlüssel funktioniert die App vollständig, nur ohne Erkennung und Schätzungen.</p>
-<p><strong>Wie sichere ich meine Daten?</strong><br>
-Mit iCloud gleicht die App Deine Weine zwischen Deinen Geräten ab. Zusätzlich kannst Du unter Einstellungen ein Backup als Datei speichern und später wiederherstellen.</p>
+<section id="funktionen" class="band">
+  <div class="wrap">
+    <h2>Alles, was Dein Keller braucht.<br><span class="muted">Nichts, was stört.</span></h2>
+    <div class="grid">
+      <article class="tile"><h3>Erfassen</h3><p>Etikett fotografieren, Weingut, Jahrgang und Lagerort ergänzen. Fertig.</p></article>
+      <article class="tile"><h3>Im Blick</h3><p>Liste oder Kacheln. Täglich eine Empfehlung, Trinkreife auf einen Blick, Filter und Suche.</p></article>
+      <article class="tile"><h3>Merkliste</h3><p>Aus Deiner Wertung wird ein klares Urteil: wieder kaufen, bedingt oder nicht.</p></article>
+      <article class="tile"><h3>Statistik</h3><p>Kellerwert, Durchschnittspreis, wertvollste Flaschen. Nach Art, Traube, Jahrgang und Land.</p></article>
+    </div>
+  </div>
+</section>
 
-<footer><a href="datenschutz/">Datenschutz</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen (Apple-Standard-EULA)</a></footer>
+<section class="gallery" aria-labelledby="g-title">
+  <h2 id="g-title">Schön geordnet.</h2>
+  <p class="lead">Deine Etiketten, Deine Wertungen, Dein Kellerwert.</p>
+  <div class="strip" tabindex="0" aria-label="Bildschirmfotos, seitlich scrollbar">
+    <figure><img class="phone" src="img/iphone-02-kacheln.webp" width="600" height="1304" loading="lazy" alt="Kachelansicht mit den Etiketten aller Weine im Keller"><figcaption>Kacheln</figcaption></figure>
+    <figure><img class="phone" src="img/iphone-04-merkliste.webp" width="600" height="1304" loading="lazy" alt="Merkliste mit Urteil: wieder kaufen, bedingt kaufen, nicht kaufen"><figcaption>Merkliste</figcaption></figure>
+    <figure><img class="phone" src="img/iphone-05-statistik.webp" width="600" height="1304" loading="lazy" alt="Statistik mit Kellerwert, Durchschnittspreis und Verteilung der Flaschen"><figcaption>Statistik</figcaption></figure>
+  </div>
+  <p class="small">Alle Weine im Bild sind erfunden.</p>
+</section>
+
+<section class="band">
+  <div class="wrap center">
+    <h2>Auch auf dem iPad.</h2>
+    <p class="lead">Mehr Platz für Deine Etiketten. iCloud hält iPhone und iPad gleich.</p>
+    <img class="tablet" src="img/ipad-kacheln.webp" width="1200" height="750" loading="lazy" alt="Cellabrate auf dem iPad: Kachelansicht mit dreizehn Weinen und Filterleiste">
+  </div>
+</section>
+
+<section class="split">
+  <div class="wrap two">
+    <div>
+      <h2>KI, wenn Du willst.</h2>
+      <p>Auf Wunsch liest eine KI das Etikett und schätzt Punkte, Preisspanne in der Schweiz und Trinkreife. Mit Deinem eigenen Schlüssel für Claude (Anthropic) oder ChatGPT (OpenAI). Ohne Schlüssel läuft alles andere genauso.</p>
+    </div>
+    <div>
+      <h2>Deine Daten bleiben Deine.</h2>
+      <p>Gespeichert auf Deinem Gerät und in Deinem privaten iCloud. Export als CSV, Backup als Datei. Keine Werbung. Kein Tracking. Kein Konto.</p>
+    </div>
+  </div>
+</section>
+
+<section id="preis" class="band">
+  <div class="wrap center">
+    <h2>Einfacher Preis.</h2>
+    <div class="prices">
+      <div class="price"><p class="plan">Gratis</p><p class="amount">CHF 0</p><p>Bis zu 9 Weine.<br>Alle Funktionen.</p></div>
+      <div class="price"><p class="plan">Jahresabo</p><p class="amount">CHF 8</p><p>Beliebig viele Weine.<br>Pro Jahr, jederzeit kündbar.</p></div>
+    </div>
+    <p class="small narrow">Bearbeiten, Backup, Wiederherstellen und Export gehen immer, auch ohne Abo. Das Abo läuft über Deinen Apple-Account und verlängert sich automatisch, wenn Du es nicht mindestens 24 Stunden vor Ablauf kündigst.</p>
+  </div>
+</section>
+
+<section id="support" class="support">
+  <div class="wrap narrow">
+    <h2>Support</h2>
+    <p>Fragen, Probleme oder Wünsche zur App? Schreib an <a href="mailto:support@cellabrate.party">support@cellabrate.party</a>.</p>
+    <h3>Häufige Fragen</h3>
+    <details>
+      <summary>Was kostet Cellabrate?</summary>
+      <p>Bis zu 9 Weine sind gratis. Für beliebig viele Weine gibt es ein Jahresabo. Es verlängert sich automatisch, wenn Du es nicht mindestens 24 Stunden vor Ablauf in den Einstellungen Deines Apple-Accounts kündigst.</p>
+    </details>
+    <details>
+      <summary>Wie stelle ich einen Kauf wieder her?</summary>
+      <p>In der App unter Einstellungen → Abo → «Jahresabo ansehen» → «Käufe wiederherstellen».</p>
+    </details>
+    <details>
+      <summary>Wie funktioniert die Etikett-Erkennung?</summary>
+      <p>Sie ist freiwillig und nutzt wahlweise Claude (Anthropic) oder ChatGPT (OpenAI) mit Deinem eigenen Schlüssel (Einstellungen → KI). Die Kosten rechnet der Anbieter direkt mit Dir ab. Ohne Schlüssel funktioniert die App vollständig, nur ohne Erkennung und Schätzungen.</p>
+    </details>
+    <details>
+      <summary>Wie sichere ich meine Daten?</summary>
+      <p>Mit iCloud gleicht die App Deine Weine zwischen Deinen Geräten ab. Zusätzlich kannst Du unter Einstellungen ein Backup als Datei speichern und später wiederherstellen.</p>
+    </details>
+  </div>
+</section>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="datenschutz/">Datenschutz</a> · <a href="#support">Support</a> · <a href="mailto:support@cellabrate.party">Kontakt</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen</a></p>
+    <p>© 2026 Raphael Landolt</p>
+  </div>
+</footer>
 </body>
 </html>
