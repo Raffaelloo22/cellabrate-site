@@ -75,8 +75,12 @@ footer { margin-top: 3em; color: var(--muted); font-size: .9rem; }
 .tablet { display: block; width: 100%; height: auto; margin-top: 32px; border-radius: 18px; border: 8px solid #1d1d1f; box-shadow: 0 30px 60px rgba(0,0,0,.15); }
 @media (prefers-color-scheme: dark) { .tablet { border-color: #3a3034; } }
 
-.two { display: grid; gap: 48px; }
+.two { display: grid; gap: 48px; align-items: center; }
 @media (min-width: 760px) { .two { grid-template-columns: 1fr 1fr; gap: 64px; } }
+.stack > div + div { margin-top: 48px; }
+.shot { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); background: #f2f2f7; box-shadow: 0 24px 60px rgba(36,26,28,.10); }
+.shot-wide { max-width: 720px; margin: 48px auto 0; }
+.shot-abo { max-width: 560px; margin: 40px auto 0; background: #fff; }
 .split p { color: var(--muted); font-size: 1.1rem; margin: 0; }
 
 .prices { display: grid; gap: 16px; margin: 40px auto 28px; max-width: 640px; }
