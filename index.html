@@ -5,100 +5,82 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cellabrate – Dein Weinkeller auf iPhone und iPad</title>
 <meta name="description" content="Behalte Deinen Weinkeller im Blick: Etikett fotografieren, Trinkreife sehen, Lieblinge merken. Gratis für bis zu 9 Flaschen im Keller.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta property="og:title" content="Cellabrate – Dein Keller. Deine Momente.">
 <meta property="og:description" content="Behalte Deinen Weinkeller im Blick: Etikett fotografieren, Trinkreife sehen, Lieblinge merken.">
 <meta property="og:url" content="https://cellabrate.party/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://cellabrate.party/img/share.jpg">
+<meta property="og:image" content="https://cellabrate.party/img/share.jpg?v=20261212">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Cellabrate, die Weinkeller-App: App-Symbol, «Dein Keller. Deine Momente.» und ein iPhone mit der Weinliste">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#faf7f5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1b1416" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#100303">
 <link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<script src="home.js" defer></script>
 </head>
-<body class="home">
+<body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
-<header class="nav">
-  <div class="nav-in">
-    <a class="brand" href="./" aria-label="Cellabrate, Startseite"><img src="logo.svg" alt="" width="22" height="22"><span>Cellabrate</span></a>
-    <nav aria-label="Hauptnavigation">
-      <a href="#funktionen">Funktionen</a>
-      <a href="#preis">Preis</a>
-      <a href="#support">Support</a>
-    </nav>
-  </div>
+<header>
+  <a class="brand" href="./"><img src="logo.svg" width="34" height="34" alt="">Cellabrate</a>
+  <nav><a href="#funktionen">Funktionen</a><a href="#preis">Preis</a><a href="#support">Support</a></nav>
 </header>
-
 <main id="inhalt">
 <section class="hero">
-  <img class="appicon" src="logo.svg" alt="App-Symbol von Cellabrate: ein Weinglas auf weinrotem Grund" width="112" height="112">
-  <p class="eyebrow">Cellabrate <span class="eyebrow-sub"><span class="dot">· </span>Die Weinkeller-App</span></p>
-  <h1>Dein Keller.<br>Deine Momente.</h1>
-  <p class="lead">Etikett fotografieren. Trinkreife sehen. Lieblinge merken.<br>Gratis für bis zu 9 Flaschen im Keller.</p>
-  <!-- Nach der Freigabe: durch den offiziellen «Laden im App Store»-Badge mit Link ersetzen. -->
-  <p class="cta"><span class="pill" aria-disabled="true">Bald im App Store</span></p>
-  <p class="small">Für iPhone und iPad.</p>
-  <img class="phone hero-phone" src="img/iphone-01-weine.webp" width="600" height="1304" alt="Weinliste in Cellabrate mit Empfehlung des Tages, Trinkreife, Wertung und Preis je Wein" fetchpriority="high">
-</section>
-
-<section id="funktionen" class="band">
-  <div class="wrap">
-    <h2>Alles, was Dein Keller braucht.<br><span class="muted">Nichts, was stört.</span></h2>
-    <img class="shot shot-wide" src="img/app-liste.webp" width="880" height="713" loading="lazy" alt="Ausschnitt aus Cellabrate: Empfehlung des Tages, Filter nach Art, Tier, Trinkreife und Wertung, darunter zwei Weine mit Etikett, Trinkreife, Punkten, Preis und Menge">
-    <div class="grid">
-      <article class="tile"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><h3>Erfassen</h3><p>Etikett fotografieren, Weingut, Jahrgang und Lagerort ergänzen. Wenn Du willst, übernimmt die KI das für Dich.</p></article>
-      <article class="tile"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><h3>Im Blick</h3><p>Liste oder Kacheln. Täglich eine Empfehlung, Trinkreife auf einen Blick, Filter und Suche.</p></article>
-      <article class="tile"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><h3>Merkliste</h3><p>Aus Deiner Wertung wird ein klares Urteil: wieder kaufen, bedingt oder nicht.</p></article>
-      <article class="tile"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/></svg></span><h3>Statistik</h3><p>Kellerwert, Durchschnittspreis, wertvollste Flaschen. Nach Art, Traube, Jahrgang, Land und Lagerort.</p></article>
-    </div>
+  <img class="wine" src="img/wein.jpg" alt="" fetchpriority="high">
+  <div>
+    <h1>Welchen Wein<br>öffnen wir heute?</h1>
+    <p>Cellabrate zeigt Dir, welche Flaschen in Deinem Keller jetzt trinkreif sind.</p>
+    <a class="btn" href="#funktionen">App entdecken <span aria-hidden="true">↓</span></a>
+    <small>Bald im App Store für iPhone und iPad</small>
   </div>
 </section>
-
-<section class="gallery" aria-labelledby="g-title">
-  <h2 id="g-title">Schön geordnet.</h2>
-  <p class="lead">Deine Etiketten, Deine Wertungen, Dein Kellerwert.</p>
-  <div class="strip" tabindex="0" aria-label="Bildschirmfotos, seitlich scrollbar">
-    <figure><img class="phone" src="img/iphone-02-kacheln.webp" width="600" height="1304" loading="lazy" alt="Kachelansicht mit den Etiketten aller Weine im Keller"><figcaption>Kacheln</figcaption></figure>
-    <figure><img class="phone" src="img/iphone-04-merkliste.webp" width="600" height="1304" loading="lazy" alt="Merkliste mit Urteil: wieder kaufen, bedingt kaufen, nicht kaufen"><figcaption>Merkliste</figcaption></figure>
-    <figure><img class="phone" src="img/iphone-05-statistik.webp" width="600" height="1304" loading="lazy" alt="Statistik mit Balkengrafiken: Wert nach Tier, Flaschen nach Art und nach Traube"><figcaption>Statistik</figcaption></figure>
-  </div>
-  <p class="small">Alle Weine im Bild sind erfunden.</p>
-</section>
-
-<section class="band">
-  <div class="wrap center">
-    <h2>Auch auf dem iPad.</h2>
-    <p class="lead">Mehr Platz für Deine Etiketten. iCloud hält iPhone und iPad gleich.</p>
-    <img class="tablet" src="img/ipad-kacheln.webp" width="1200" height="750" loading="lazy" alt="Cellabrate auf dem iPad: Kachelansicht mit grossen Weinetiketten und Filterleiste">
-  </div>
-</section>
-
-<section class="split">
-  <div class="wrap two">
-    <div class="stack">
-    <div>
-      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg></span>
-      <h2>KI, wenn Du willst.</h2>
-      <p>Auf Wunsch liest eine KI das Etikett und schätzt Punkte, Preisspanne in der Schweiz und Trinkreife. Mit Deinem eigenen Schlüssel für Claude (Anthropic) oder ChatGPT (OpenAI). Ohne Schlüssel läuft alles andere genauso.</p>
+<section id="funktionen">
+  <div>
+    <h2>Dein Weinkeller<br>in der Tasche.</h2>
+    <div class="choices" aria-label="App-Ansichten" role="group">
+      <button aria-pressed="true">Weinliste</button>
+      <button aria-pressed="false">Etiketten</button>
+      <button aria-pressed="false">Merkliste</button>
+      <button aria-pressed="false">Statistik</button>
     </div>
-    <div>
-      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-      <h2>Deine Daten bleiben Deine.</h2>
-      <p>Gespeichert auf Deinem Gerät und in Deinem privaten iCloud. Export als CSV, Backup als Datei. Keine Werbung. Kein Tracking. Kein Konto.</p>
+    <div class="copy" aria-live="polite">
+      <p>Filtere nach Trinkreife oder lass Dich von der Empfehlung des Tages inspirieren.</p>
+      <p hidden>Du erinnerst Dich an das Etikett, aber nicht an den Namen? In der Kachelansicht findest Du die Flasche wieder.</p>
+      <p hidden>Halte nach dem letzten Glas fest, welchen Wein Du wieder kaufen möchtest.</p>
+      <p hidden>Entdecke Deine häufigsten Rebsorten und sieh, wie viel Dein Keller insgesamt wert ist.</p>
     </div>
-    </div>
-    <img class="shot" src="img/app-ki.webp" width="880" height="733" loading="lazy" alt="Ausschnitt aus Cellabrate: KI-Schätzung für einen Wein mit 88 von 100 Punkten, Preisspanne CHF 17–22, Trinkreife 2021–2026 und kurzer Beschreibung">
   </div>
+  <figure>
+    <div class="phone">
+      <img src="img/iphone-01-weine.webp?v=20261212" alt="Weinliste mit Trinkreife und Tagesempfehlung">
+      <img hidden src="img/iphone-02-kacheln.webp?v=20261212" alt="Kachelansicht der Weinetiketten">
+      <img hidden src="img/iphone-04-merkliste.webp?v=20261212" alt="Merkliste mit Bewertungen">
+      <img hidden src="img/iphone-05-statistik.webp" alt="Statistik des Weinkellers">
+    </div>
+    <figcaption>Beispieldaten mit KI-generierten Etiketten</figcaption>
+  </figure>
 </section>
-
+<section class="scan">
+  <div>
+    <h2>Vom Etikett<br>in den Keller.</h2>
+    <p>Fotografiere die Flasche und ergänze Weingut, Jahrgang und Lagerort. Auf Wunsch liest die KI das Etikett und schätzt Trinkreife, Punkte und Schweizer Preise.</p>
+    <small>Dafür brauchst Du einen eigenen API-Schlüssel für Claude oder ChatGPT. Der Anbieter verrechnet die Nutzung separat.</small>
+  </div>
+  <img loading="lazy" src="img/app-ki.webp" width="880" height="734" alt="Einstellungen zur optionalen KI-Erkennung">
+</section>
+<section class="tablet">
+  <h2>Mehr Platz auf dem iPad.</h2>
+  <p>Über Deine private iCloud bleibt Dein Keller auf iPhone und iPad synchron.</p>
+  <img loading="lazy" src="img/ipad-kacheln.webp?v=20261212" width="1200" height="750" alt="Etikettengalerie auf dem iPad">
+  <h3>Deine Sammlung bleibt privat.</h3>
+  <p>Cellabrate speichert Deine Weine auf Deinem Gerät und in Deiner privaten iCloud. Du kannst sie als CSV exportieren oder als Datei sichern. Kein Konto bei uns, keine Werbung, kein Tracking.</p>
+  <a href="datenschutz/">Mehr zum Datenschutz</a>
+</section>
 <section id="preis" class="band">
   <div class="wrap center">
     <h2>Einfacher Preis.</h2>
-    <img class="shot shot-abo" src="img/app-abo.webp" width="880" height="427" loading="lazy" alt="Ausschnitt aus Cellabrate: Cellabrate Jahresabo, gratis bis zu 9 Flaschen im Keller, mit dem Abo beliebig viele; Restore, Backup und Export immer ohne Abo">
     <div class="prices">
       <div class="price"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8.5 21h7"/></svg></span><p class="plan">Gratis</p><p class="amount">CHF 0</p><p>Bis zu 9 Flaschen im Keller.<br>Alle Funktionen.</p></div>
       <div class="price"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h4l-1 6a2 2 0 0 1-4 0zM14 3h4l1 6a2 2 0 0 1-4 0z"/><path d="M7 11v9M17 11v9M5 21h4M15 21h4"/></svg></span><p class="plan">Jahresabo</p><p class="amount">CHF 8</p><p>Beliebig viele Weine.<br>Pro Jahr, jederzeit kündbar.</p></div>
