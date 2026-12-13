@@ -3,6 +3,7 @@
 ## 2026-12-13
 
 ### Neu
+- Datenschutz: eigener Abschnitt für die Android-App (gleicher Text wie in der App, mit Play Integrity und dem Merkmal gegen neue Gratis-Erkennungen nach einer Neuinstallation); der bisherige Text steht unter «iPhone und iPad».
 - Bleibt man im Abschnitt «Dein Weinkeller in der Tasche» stehen, wechseln Weinliste, Etiketten, Merkliste und Statistik alle 4,5 Sekunden von selbst. Scrollen startet die Wartezeit neu, Zeigen auf die Knöpfe oder Tastaturfokus hält an, und ein Klick auf eine Ansicht beendet den Rundgang. Bei «Bewegung reduzieren» läuft er nicht.
 
 ### Geändert
