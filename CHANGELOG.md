@@ -3,6 +3,8 @@
 ## 2026-12-13
 
 ### Geändert
+- Weinglas im Hero zoomt einmal ein und steht dann still, statt endlos weiterzuschweben.
+- Hero füllt genau den Bildschirm, ohne dass der nächste Abschnitt unten hervorblitzt.
 - Datenschutz als eigener Abschnitt «Deine Sammlung bleibt privat.» mit Schloss-Symbol.
 - Preis: «pro Jahr» bzw. «dauerhaft» direkt unter dem Betrag.
 - Statistik-Text passt zum neuen Bild (Wert nach Art, Land und Flasche).
@@ -19,6 +21,9 @@
 
 ### Behoben
 - iPhone-Vorschau: Die Liste läuft jetzt unter der Tab-Leiste durch, statt dass dort stehende Zeilen durchschimmern.
+- Sichtbarer Fokusrahmen für Tastaturbedienung (weinrot, auf dunklem Grund hell).
+- Knöpfe der Ansichten und «Weitere Weine» auf dem Handy mindestens 44 px hoch.
+- Auf kleinen Handys (320 px) ist «App entdecken» ganz sichtbar.
 - Tippflächen von Navigation, Fusszeile und «Mehr zum Datenschutz» mindestens 44 px hoch.
 - Knopf unter dem iPhone zeigt «Zurück zum Anfang» erst, wenn die Liste ganz durchgelaufen ist.
 - Preis und Support nutzten noch Klassen der alten Seite ohne Gestaltung; Abstände neu gesetzt.
