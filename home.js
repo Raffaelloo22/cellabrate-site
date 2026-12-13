@@ -45,7 +45,8 @@ const screens = Array.from(phone.querySelectorAll('img'), image => {
 });
 const list = extend(screens[0], 'list', 100 * 2058 / 1304);
 const tiles = extend(screens[1], 'grid', 100 * 1905 / 1304);
-const gallery = extend(tablet, 'ipad', 100 * 2984 / 900);
+// Phones get the 600 px gallery, the same picture at half the weight.
+const gallery = extend(tablet, matchMedia('(max-width: 800px)').matches ? 'ipad-600' : 'ipad', 100 * 2984 / 900);
 
 function controls(device) {
   const button = document.createElement('button');

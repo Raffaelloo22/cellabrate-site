@@ -46,6 +46,8 @@ figcaption {margin-top:38px;font-size:13px}
 .ipad {position:relative;overflow:hidden;border:clamp(6px,1.4vw,12px) solid #191517;box-shadow:0 18px 48px #33072026}
 .tablet p,.privacy p,.narrow,.prices {max-width:700px;margin:24px auto}
 .privacy .ico {color:#650e30}
+.tablet + .privacy {padding-top:0}
+.ipad picture {display:block}
 .prices {display:flex;margin:48px auto}
 .price {flex:1;padding:16px}
 .price + .price {border-left:1px solid #ffffff50}
@@ -62,13 +64,14 @@ summary::-webkit-details-marker {display:none}
 summary::after {content:"+";position:absolute;right:4px;top:12px;font-size:28px;font-weight:300;color:#650e30}
 details[open] summary::after {content:"–"}
 details p {margin:0 0 20px}
-footer {background:#150609;text-align:center;color:white;padding:28px 6%;font-size:15px}
+footer {background:#150609;text-align:center;color:white;padding:52px 6%;font-size:15px}
 footer p {margin:6px 0}
 @media(max-width:800px){
   header {padding:8px 6%}
   section {padding-left:6%;padding-right:6%}
   h2 {font-size:clamp(30px,8.7vw,36px)}
   .amount {font-size:min(44px,12vw)}
+  h3 {font-size:24px}
   .brand {font-size:23px;gap:6px}
   .brand img {width:26px;height:26px}
   nav {font-size:15px;gap:0}
