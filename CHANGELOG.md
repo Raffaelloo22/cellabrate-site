@@ -4,6 +4,18 @@
 
 ### Geändert
 - Preis: Das Gratis-Angebot heisst neu «Gratis · App Tasting».
+- Titel, Logo-Schrift und Preise einheitlich in der Serifenschrift des Hero.
+- Jahrespreis ohne Animation (zählte von CHF 20 herunter).
+- Vorschaubild und Titel beim Teilen zeigen das Weinglas und «Welchen Wein öffnen wir heute?».
+- Häufige Fragen mit «+» und «–» statt der Browser-Pfeile.
+- Preis: Hinweis «Dein Abo sichert die Weiterentwicklung der App.» ergänzt.
+- Bildunterschrift beim iPhone: «Beispieldaten mit erfundenen Etiketten».
+- iPhone-Vorschau neu aus der aktuellen App aufgenommen (Weinliste, Etiketten, Merkliste, Statistik); Weinliste und Etiketten scrollen doppelt so weit.
+
+### Behoben
+- Tippflächen von Navigation, Fusszeile und «Mehr zum Datenschutz» mindestens 44 px hoch.
+- Knopf unter dem iPhone zeigt «Zurück zum Anfang» erst, wenn die Liste ganz durchgelaufen ist.
+- Preis und Support nutzten noch Klassen der alten Seite ohne Gestaltung; Abstände neu gesetzt.
 
 ## 2026-12-12
 
