@@ -89,6 +89,7 @@ footer p {margin:6px 0}
   .prices {display:block}
   .price + .price {border:0;border-top:1px solid #ffffff50}
 }
+@media(min-width:1200px){body{font-size:20px}}
 @media(max-width:380px){.brand img{display:none} nav a{padding:0 5px}}
 @media(prefers-reduced-motion:no-preference){
   html {scroll-behavior:smooth}

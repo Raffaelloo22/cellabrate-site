@@ -6,6 +6,7 @@
 - Bleibt man im Abschnitt «Dein Weinkeller in der Tasche» stehen, wechseln Weinliste, Etiketten, Merkliste und Statistik alle 4,5 Sekunden von selbst. Scrollen startet die Wartezeit neu, Zeigen auf die Knöpfe oder Tastaturfokus hält an, und ein Klick auf eine Ansicht beendet den Rundgang. Bei «Bewegung reduzieren» läuft er nicht.
 
 ### Geändert
+- Fliesstext auf grossen Bildschirmen (ab 1200 px) 20 statt 18 px gross.
 - Handys laden die iPad-Vorschau in 600 px Breite (150 statt 440 KB).
 - Fusszeile mit mehr Luft oben und unten.
 - Auf dem Handy ist der Hero-Titel wieder die grösste Schrift: Abschnittstitel und Preise kleiner.
@@ -32,7 +33,7 @@
 - iPhone-Vorschau: Die Liste läuft jetzt unter der Tab-Leiste durch, statt dass dort stehende Zeilen durchschimmern.
 - «Häufige Fragen» auf dem Handy kleiner als die Abschnittstitel.
 - Keine doppelte Lücke mehr zwischen iPad- und Datenschutz-Abschnitt.
-- Kein einzelnes Wort mehr allein auf der letzten Zeile eines Absatzes; «KI-Erkennungen» bricht nicht mehr am Bindestrich um.
+- Kein einzelnes Wort mehr allein auf der letzten Zeile eines Absatzes; «KI-Erkennungen» bricht weder am Bindestrich noch nach der Zahl um.
 - Navigation rechts bündig mit dem Seitenrand.
 - Sichtbarer Fokusrahmen für Tastaturbedienung (weinrot, auf dunklem Grund hell).
 - Knöpfe der Ansichten und «Weitere Weine» auf dem Handy mindestens 44 px hoch.
