@@ -60,17 +60,51 @@ function controls(device) {
 }
 const mobile = controls(phone);
 const pad = controls(tablet);
+let current = 0;
+function show(index) {
+  current = index;
+  mobile.override = null;
+  mobile.button.hidden = index > 1;
+  buttons.forEach((option, i) => {
+    option.setAttribute('aria-pressed', String(i === index));
+    screens[i].hidden = descriptions[i].hidden = i !== index;
+  });
+  update();
+}
 buttons.forEach((button, index) => {
   button.addEventListener('click', () => {
-    mobile.override = null;
-    mobile.button.hidden = index > 1;
-    buttons.forEach((option, i) => {
-      option.setAttribute('aria-pressed', String(i === index));
-      screens[i].hidden = descriptions[i].hidden = i !== index;
-    });
-    update();
+    tour.stopped = true; // the visitor has taken over
+    clearTimeout(tour.timer);
+    show(index);
   });
 });
+
+// Whoever lingers on the section gets a tour: after a few quiet seconds the
+// views take turns. Scrolling restarts the wait, pointing at the view buttons or
+// keyboard focus in the section pauses it, and choosing a view ends it for good.
+const tour = {stopped:false, visible:false, held:false, timer:0};
+const DWELL = 4500;
+function schedule() {
+  clearTimeout(tour.timer);
+  if (tour.stopped || !tour.visible || tour.held || !moving() || document.hidden) return;
+  tour.timer = setTimeout(() => {
+    show((current + 1) % buttons.length);
+    schedule();
+  }, DWELL);
+}
+new IntersectionObserver(([entry]) => {
+  tour.visible = entry.isIntersecting;
+  schedule();
+}, {threshold:.8}).observe(phone);
+const hold = held => () => { tour.held = held; schedule(); };
+const choices = document.querySelector('.choices');
+choices.addEventListener('pointerenter', hold(true));
+choices.addEventListener('pointerleave', hold(false));
+const area = document.querySelector('#funktionen');
+area.addEventListener('focusin', hold(true));
+area.addEventListener('focusout', hold(false));
+window.addEventListener('scroll', schedule, {passive:true});
+document.addEventListener('visibilitychange', schedule);
 
 const clamp = n => Math.min(1, Math.max(0, n));
 function position(device, state, box, view) {
@@ -109,6 +143,7 @@ function configureMotion() {
   document.body.classList.toggle('motion-on', manualMotion);
   mobile.override = pad.override = null;
   render();
+  schedule();
 }
 motion.addEventListener('click', () => {
   manualMotion = !manualMotion;

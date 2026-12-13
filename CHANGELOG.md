@@ -2,6 +2,9 @@
 
 ## 2026-12-13
 
+### Neu
+- Bleibt man im Abschnitt «Dein Weinkeller in der Tasche» stehen, wechseln Weinliste, Etiketten, Merkliste und Statistik alle 4,5 Sekunden von selbst. Scrollen startet die Wartezeit neu, Zeigen auf die Knöpfe oder Tastaturfokus hält an, und ein Klick auf eine Ansicht beendet den Rundgang. Bei «Bewegung reduzieren» läuft er nicht.
+
 ### Geändert
 - Auf dem Handy ist der Hero-Titel wieder die grösste Schrift: Abschnittstitel und Preise kleiner.
 - Einheitlicher Seitenrand links und rechts für Kopfzeile, Hero und alle Abschnitte.
