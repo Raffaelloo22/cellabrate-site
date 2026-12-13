@@ -22,7 +22,7 @@ function extend(container, file, length) {
     container.append(strip);
     update();
   };
-  feed.src = 'img/feed-' + file + '.webp?v=20261213';
+  feed.src = 'img/feed-' + file + '.webp?v=2026121302';
   return feed;
 }
 
@@ -37,7 +37,7 @@ const screens = Array.from(phone.querySelectorAll('img'), image => {
 });
 const list = extend(screens[0], 'list', 100 * 2058 / 1304);
 const tiles = extend(screens[1], 'grid', 100 * 1905 / 1304);
-const gallery = extend(tablet, 'ipad', 100 * 1600 / 750);
+const gallery = extend(tablet, 'ipad', 100 * 2984 / 900);
 
 function controls(device) {
   const button = document.createElement('button');
@@ -89,7 +89,7 @@ function render() {
   // Translate the actual image, avoiding inherited animated variables on iOS.
   list.style.transform = 'translate3d(0,' + (-100 * 600 / 2058 * p) + '%,0)';
   tiles.style.transform = 'translate3d(0,' + (-100 * 572 / 1905 * p) + '%,0)';
-  gallery.style.transform = 'translate3d(0,' + (-100 * 397 / 1600 * t) + '%,0)';
+  gallery.style.transform = 'translate3d(0,' + (-100 * 800 / 2984 * t) + '%,0)';
 }
 function update() {
   if (!pending) requestAnimationFrame(render);

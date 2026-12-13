@@ -3,6 +3,7 @@
 ## 2026-12-13
 
 ### Geändert
+- iPad-Vorschau neu aus der aktuellen App aufgenommen (Etikettengalerie im Hochformat).
 - Preis: Das Gratis-Angebot heisst neu «Gratis · App Tasting».
 - Titel, Logo-Schrift und Preise einheitlich in der Serifenschrift des Hero.
 - Jahrespreis ohne Animation (zählte von CHF 20 herunter).

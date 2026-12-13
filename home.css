@@ -90,7 +90,7 @@ footer p {margin:6px 0}
 .ipad img {display:block;width:100%;height:auto}
 .preview-strip {position:absolute;inset:0;pointer-events:none;overflow:hidden;clip-path:inset(34% 0 8.7%)}
 .screen:first-child .preview-strip {clip-path:inset(37% 0 8.7%)}
-.ipad .preview-strip {clip-path:inset(36% 0 0)}
+.ipad .preview-strip {clip-path:inset(38% 0 0)}
 .preview-strip img.feed {display:block;width:100%;height:var(--length);transform:translate3d(0,0,0)}
 #motion {color:white;margin-top:16px}
 .more {margin-top:18px}
