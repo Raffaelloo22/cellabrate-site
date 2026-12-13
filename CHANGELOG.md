@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-13
+
+### Geändert
+- Preis: Das Gratis-Angebot heisst neu «Gratis · App Tasting».
+
 ## 2026-12-12
 
 ### Geändert
