@@ -3,6 +3,10 @@
 ## 2026-12-13
 
 ### Geändert
+- Auf dem Handy ist der Hero-Titel wieder die grösste Schrift: Abschnittstitel und Preise kleiner.
+- Einheitlicher Seitenrand links und rechts für Kopfzeile, Hero und alle Abschnitte.
+- Datenschutz-Abschnitt auf weissem statt rosa Grund.
+- Knopf unter dem iPhone heisst «Mehr Weine zeigen ↓».
 - Weinglas im Hero zoomt einmal ein und steht dann still, statt endlos weiterzuschweben.
 - Hero füllt genau den Bildschirm, ohne dass der nächste Abschnitt unten hervorblitzt.
 - Datenschutz als eigener Abschnitt «Deine Sammlung bleibt privat.» mit Schloss-Symbol.
@@ -21,6 +25,8 @@
 
 ### Behoben
 - iPhone-Vorschau: Die Liste läuft jetzt unter der Tab-Leiste durch, statt dass dort stehende Zeilen durchschimmern.
+- Kein einzelnes Wort mehr allein auf der letzten Zeile eines Absatzes; «KI-Erkennungen» bricht nicht mehr am Bindestrich um.
+- Navigation rechts bündig mit dem Seitenrand.
 - Sichtbarer Fokusrahmen für Tastaturbedienung (weinrot, auf dunklem Grund hell).
 - Knöpfe der Ansichten und «Weitere Weine» auf dem Handy mindestens 44 px hoch.
 - Auf kleinen Handys (320 px) ist «App entdecken» ganz sichtbar.

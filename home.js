@@ -81,7 +81,7 @@ function position(device, state, box, view) {
   const scroll = moving() ? clamp((progress - .29) / .34) : 0;
   state.progress = state.override ?? scroll;
   // Only offer the way back once the list has really reached its end.
-  const label = state.progress < .98 ? 'Weitere Weine ↓' : 'Zurück zum Anfang ↑';
+  const label = state.progress < .98 ? 'Mehr Weine zeigen ↓' : 'Zurück zum Anfang ↑';
   if (state.button.textContent !== label) state.button.textContent = label;
   return state.progress;
 }
