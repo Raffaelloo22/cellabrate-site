@@ -20,6 +20,14 @@ function extend(container, file, length) {
   feed.onload = () => {
     strip.append(feed);
     container.append(strip);
+    // On the iPhone the list runs under the floating tab bar, so lay the bar on top.
+    if (container.classList.contains('screen')) {
+      const bar = new Image();
+      bar.alt = '';
+      bar.className = 'tabbar';
+      bar.src = 'img/iphone-tabbar.webp?v=20261213';
+      container.append(bar);
+    }
     update();
   };
   feed.src = 'img/feed-' + file + '.webp?v=2026121302';

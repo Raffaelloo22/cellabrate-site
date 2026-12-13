@@ -3,6 +3,10 @@
 ## 2026-12-13
 
 ### Geändert
+- Datenschutz als eigener Abschnitt «Deine Sammlung bleibt privat.» mit Schloss-Symbol.
+- Preis: «pro Jahr» bzw. «dauerhaft» direkt unter dem Betrag.
+- Statistik-Text passt zum neuen Bild (Wert nach Art, Land und Flasche).
+- iPhone-Vorschau auf grossen Bildschirmen grösser (bis 380 px).
 - iPad-Vorschau neu aus der aktuellen App aufgenommen (Etikettengalerie im Hochformat).
 - Preis: Das Gratis-Angebot heisst neu «Gratis · App Tasting».
 - Titel, Logo-Schrift und Preise einheitlich in der Serifenschrift des Hero.
@@ -14,6 +18,7 @@
 - iPhone-Vorschau neu aus der aktuellen App aufgenommen (Weinliste, Etiketten, Merkliste, Statistik); Weinliste und Etiketten scrollen doppelt so weit.
 
 ### Behoben
+- iPhone-Vorschau: Die Liste läuft jetzt unter der Tab-Leiste durch, statt dass dort stehende Zeilen durchschimmern.
 - Tippflächen von Navigation, Fusszeile und «Mehr zum Datenschutz» mindestens 44 px hoch.
 - Knopf unter dem iPhone zeigt «Zurück zum Anfang» erst, wenn die Liste ganz durchgelaufen ist.
 - Preis und Support nutzten noch Klassen der alten Seite ohne Gestaltung; Abstände neu gesetzt.
