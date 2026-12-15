@@ -1,3 +1,11 @@
+// The pages in /fr/, /it/ and /en/ share this script; images sit next to it.
+const base = new URL('.', document.currentScript.src).href;
+const text = {
+  de: ['Mehr Weine zeigen ↓', 'Zurück zum Anfang ↑', 'Animationen einschalten', 'Animationen ausschalten'],
+  fr: ['Voir plus de vins ↓', 'Retour au début ↑', 'Activer les animations', 'Désactiver les animations'],
+  it: ['Mostra altri vini ↓', 'Torna all’inizio ↑', 'Attiva le animazioni', 'Disattiva le animazioni'],
+  en: ['Show more wines ↓', 'Back to the top ↑', 'Turn animations on', 'Turn animations off'],
+}[document.documentElement.lang.slice(0, 2)];
 const buttons = document.querySelectorAll('.choices button');
 const phone = document.querySelector('.phone');
 const figure = phone.closest('figure');
@@ -25,12 +33,12 @@ function extend(container, file, length) {
       const bar = new Image();
       bar.alt = '';
       bar.className = 'tabbar';
-      bar.src = 'img/iphone-tabbar.webp?v=20261213';
+      bar.src = base + 'img/iphone-tabbar.webp?v=20261213';
       container.append(bar);
     }
     update();
   };
-  feed.src = 'img/feed-' + file + '.webp?v=2026121302';
+  feed.src = base + 'img/feed-' + file + '.webp?v=2026121302';
   return feed;
 }
 
@@ -116,7 +124,7 @@ function position(device, state, box, view) {
   const scroll = moving() ? clamp((progress - .29) / .34) : 0;
   state.progress = state.override ?? scroll;
   // Only offer the way back once the list has really reached its end.
-  const label = state.progress < .98 ? 'Mehr Weine zeigen ↓' : 'Zurück zum Anfang ↑';
+  const label = state.progress < .98 ? text[0] : text[1];
   if (state.button.textContent !== label) state.button.textContent = label;
   return state.progress;
 }
@@ -140,7 +148,7 @@ function update() {
 }
 function configureMotion() {
   motion.hidden = !reduced.matches;
-  motion.textContent = manualMotion ? 'Animationen ausschalten' : 'Animationen einschalten';
+  motion.textContent = manualMotion ? text[3] : text[2];
   document.body.classList.toggle('motion-on', manualMotion);
   mobile.override = pad.override = null;
   render();
@@ -160,3 +168,14 @@ reduced.addEventListener('change', () => {
 });
 configureMotion();
 
+
+// The language menu works without script; this only closes it again.
+const language = document.querySelector('.lang');
+document.addEventListener('click', event => {
+  if (!language.contains(event.target)) language.open = false;
+});
+language.addEventListener('keydown', event => {
+  if (event.key !== 'Escape' || !language.open) return;
+  language.open = false;
+  language.querySelector('summary').focus();
+});

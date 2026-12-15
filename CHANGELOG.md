@@ -1,5 +1,18 @@
 # Change Log
 
+## 2026-12-15
+
+### Neu
+- Sprachauswahl oben rechts: Die Website gibt es auf Deutsch, Französisch (`/fr/`), Italienisch (`/it/`) und Englisch (`/en/`), samt Datenschutz, Abobedingungen und Vorschaubild beim Teilen. Ohne Cookies; die bisherigen Adressen bleiben deutsch.
+- Hinweis, dass die App Deutsch, Französisch, Italienisch und Englisch spricht, im Hero und in den häufigen Fragen.
+
+### Geändert
+- Auf schmalen Handys steht in der Kopfzeile die Sprachauswahl statt «Funktionen»; dorthin führt «App entdecken».
+
+### Behoben
+- Fokusrahmen in der Kopfzeile hell statt dunkel auf dunklem Grund.
+- Bildbeschreibung im KI-Abschnitt passt zum Bild.
+
 ## 2026-12-13
 
 ### Neu

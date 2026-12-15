@@ -7,6 +7,9 @@ h1 { font-size: 2rem; margin: 0 0 4px; }
 h2 { font-size: 1.15rem; margin-top: 2em; }
 p.sub { color: var(--muted); margin-top: 0; }
 a { color: var(--accent); }
+.langs { display: flex; flex-wrap: wrap; gap: 0 18px; margin: -20px 0 20px; font-size: .9rem; }
+.langs a { display: inline-flex; align-items: center; min-height: 44px; }
+.langs [aria-current] { color: inherit; font-weight: 600; text-decoration: none; }
 footer { margin-top: 3em; color: var(--muted); font-size: .9rem; }
 
 /* ===== Startseite (nur body.home) ===== */
