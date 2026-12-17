@@ -22,8 +22,12 @@ h1,h2,h3 {margin:0;line-height:1.02;letter-spacing:-.03em;text-wrap:balance;font
 h1 {font:normal clamp(60px,6.15vw,126px)/.99 "Times New Roman",serif;letter-spacing:-.048em}
 .hero p {max-width:36ch;font-size:clamp(19px,1.55vw,26px);margin:28px 0 36px;color:#eadfdd}
 .btn {display:inline-flex;background:#650e30;color:white;padding:15px 27px;gap:22px;border-radius:50px;font-weight:600;font-size:17px}
-.hero .btn {background:#fffaf6;color:#280812}
+.hero .btn {background:transparent;border:1px solid #fffaf680;color:#fffaf6;padding:13px 22px;gap:14px}
+.hero .btn:hover {border-color:#fffaf6}
 .btn:hover {filter:brightness(.9)}
+.actions {display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.store {display:inline-block;border-radius:9px}
+.store img {display:block;width:auto;height:54px}
 .btn span {font-size:22px;line-height:1}
 small,.small,figcaption {display:block;font-size:15px;margin-top:18px;opacity:.8}
 h2 {font-size:clamp(42px,5vw,86px)}
@@ -90,6 +94,9 @@ footer p {margin:6px 0}
   .hero:before {background:linear-gradient(transparent 34%,#100303d9 50%,#100303 55%)}
   h1 {font-size:clamp(39px,11.5vw,78px)}
   .hero p {margin:20px 0 24px;font-size:18px}
+  .actions {gap:10px}
+  .store img {height:46px}
+  .hero .btn {min-height:46px;padding:0 15px;gap:8px;font-size:15px}
   #funktionen,.scan {display:block;padding:64px 6%}
   .choices {gap:4px;margin-top:24px}
   button {padding:11px 8px;font-size:14px}
@@ -104,7 +111,7 @@ footer p {margin:6px 0}
 @media(max-width:380px){.brand img{display:none} nav a{padding:0 5px}}
 @media(prefers-reduced-motion:no-preference){
   html {scroll-behavior:smooth}
-  .hero div,.screen:not([hidden]) {animation:enter .65s ease-out}
+  .hero > div,.screen:not([hidden]) {animation:enter .65s ease-out}
   @keyframes enter {from {opacity:0;transform:translateY(18px)}}
   .wine {animation:focus-wine 4s ease-out}
 }

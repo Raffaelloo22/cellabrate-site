@@ -1,5 +1,13 @@
 # Change Log
 
+## 2026-12-17
+
+### Neu
+- Die App ist im App Store: offizieller Apple-Badge mit Link im Hero und beim Preis, in allen vier Sprachen. Die Badges liegen lokal in `img/`.
+
+### Geändert
+- «Bald im App Store» entfällt. «App entdecken» ist neu der zweite Knopf neben dem Badge.
+
 ## 2026-12-15
 
 ### Neu
