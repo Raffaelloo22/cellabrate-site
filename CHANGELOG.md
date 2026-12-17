@@ -4,7 +4,7 @@
 
 ### Neu
 - Die App ist im App Store: offizieller Apple-Badge mit Link im Hero und beim Preis, in allen vier Sprachen. Die Badges liegen lokal in `img/`.
-- Claim «Dein Keller, Deine Momente» unter dem Namen in der Kopfzeile, in allen vier Sprachen.
+- Claim «Dein Keller. Deine Momente.» wie im App Store unter dem Namen in der Kopfzeile, in allen vier Sprachen.
 
 ### Geändert
 - «Bald im App Store» entfällt. «App entdecken» ist neu der zweite Knopf neben dem Badge.
